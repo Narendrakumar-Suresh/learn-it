@@ -1,4 +1,4 @@
- ---
+---
 name: learn
 description: Set up a learning workspace for a subject (creates AGENTS.md, theory/ and code/), or update the managed tutor prompt in an existing learning workspace. Use when the user asks to start, set up or create a learning workspace or study folder for a topic, or to update, refresh or upgrade their learning prompt or tutor rules.
 ---
